@@ -1,0 +1,48 @@
+# Unreal Engine 5 generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Builds/
+Build/Windows/
+Build/*/FileOpenOrder/
+Releases/
+Script/
+
+# Local plugin build artifacts
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Visual Studio / Rider / VS Code project files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.code-workspace
+
+# Compiled & temporary files
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.log
+*.tmp
+*.bak
+*.dmp
+*.crash
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

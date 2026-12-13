@@ -70,9 +70,3 @@ Content/UnholyFog/
       -archivedirectory="<path-to-repo>\Builds" -utf8output
     ```
 
----
-
-## Notes for Git / Git LFS
-
-Unreal binary assets (`.uasset`, `.umap`) can grow large quickly. If pushing to GitHub, enabling **Git LFS** for `*.uasset` and `*.umap` is recommended.
-"# UnholyFog_UE5.9" 
